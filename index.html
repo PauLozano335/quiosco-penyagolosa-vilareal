@@ -26,6 +26,7 @@
             line-height: 1.6;
             color: var(--dark);
             background-color: var(--light);
+            scroll-behavior: smooth;
         }
 
         /* --- HEADER & NAV --- */
@@ -93,7 +94,7 @@
         .services {
             padding: 80px 10%;
             display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
             gap: 30px;
         }
 
@@ -148,10 +149,26 @@
             border-bottom: 1px solid rgba(255,255,255,0.1);
         }
 
-        /* --- CONTACTO --- */
+        /* --- CONTACTO Y DIRECCIÓN --- */
         .contact {
             padding: 80px 10%;
             text-align: center;
+            background: white;
+        }
+
+        .address-box {
+            margin: 30px 0;
+            padding: 20px;
+            border: 2px dashed var(--accent);
+            display: inline-block;
+            border-radius: 10px;
+        }
+
+        .address-box h4 {
+            color: var(--accent);
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 5px;
         }
 
         .btn-contact {
@@ -178,6 +195,13 @@
             padding: 40px 10%;
             text-align: center;
             font-size: 0.9rem;
+        }
+
+        .footer-address {
+            margin-bottom: 15px;
+            font-style: normal;
+            display: block;
+            color: white;
         }
 
         /* Responsive */
@@ -217,11 +241,6 @@
             <p>Una selección premium de golosinas, chocolates y snacks para cualquier momento del día.</p>
         </div>
         <div class="service-card">
-            <span class="icon">🎫</span>
-            <h3>Loterías y Recargas</h3>
-            <p>Prueba suerte con la ONCE o recarga tu móvil de forma rápida y segura en nuestro mostrador.</p>
-        </div>
-        <div class="service-card">
             <span class="icon">🎁</span>
             <h3>Regalos y Papelería</h3>
             <p>Detalles de última hora, cromos, coleccionables y material básico de oficina y escolar.</p>
@@ -241,16 +260,29 @@
     </section>
 
     <section id="contacto" class="contact">
-        <h2>¿Buscas algo específico?</h2>
+        <h2>¿Dónde encontrarnos?</h2>
+        <p>Visítanos en nuestro local para disfrutar de la mejor atención.</p>
+        
+        <div class="address-box">
+            <h4>Nuestra Ubicación</h4>
+            <p><strong>Quiosco Penyagolosa</strong><br>
+            Calle Mayor, 45 (Esq. Plaza de la Iglesia)<br>
+            12001 - Castellón de la Plana</p>
+        </div>
+
+        <br>
         <p>Si quieres reservar una revista especial o un coleccionable, no dudes en avisarnos.</p>
-        <p style="margin-top: 10px;">📍 Calle del Comercio, 12 - Bajo</p>
         <a href="https://wa.me/34123456789" class="btn-contact">Contactar por WhatsApp</a>
     </section>
 
     <footer>
+        <address class="footer-address">
+            📍 Calle Mayor, 45, 12001, Castellón de la Plana
+        </address>
         <p>&copy; 2026 Quiosco Penyagolosa. Todos los derechos reservados.</p>
         <p>Diseñado con pasión para el comercio local.</p>
     </footer>
 
 </body>
 </html>
+
